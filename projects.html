@@ -4,36 +4,44 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Projects | Joseph Guidi</title>
+  <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
+  <!-- Header with Nav -->
   <header>
     <nav>
       <a href="index.html">Home</a>
-      <a href="about.html">About</a>
       <a href="projects.html">Projects</a>
+      <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
     </nav>
   </header>
-  <h1>My Projects</h1>
-  <main>
-    <section>
-      <h2>Baseball Stats Calculator</h2>
-      <p>
-        A Python app that calculates key batting metrics (BA, OBP, SLG, OPS) and saves results to CSV.
-      </p>
-      <p><strong>Tech:</strong> Python, pandas, CSV</p>
-      <a href="https://github.com/jguidi1">View on GitHub</a>
-    </section>
 
-    <section>
-      <h2>Player Stats Dashboard</h2>
-      <p>
-        Visualized player stats using pandas and matplotlib, creating interactive insights from CSV data.
-      </p>
-      <p><strong>Tech:</strong> Python, matplotlib, pandas</p>
-    </section>
-  </main>
+  <!-- Projects Section -->
+  <section id="hero">
+    <h1>Projects</h1>
+    <p>Here are some of my key projects demonstrating sports data analytics and Python programming.</p>
+  </section>
 
+  <section id="featured">
+    <div class="project">
+      <h3 id="stats-calculator">Baseball Stats Calculator</h3>
+      <p>Python script that calculates BA, OBP, SLG, OPS and saves player stats to CSV files.</p>
+      <p><strong>Tech:</strong> Python, CSV, pandas</p>
+      <a href="https://github.com/jguidi1/Baseball-Stats-Calculator" class="project-link">View on GitHub</a>
+    </div>
+
+    <div class="project">
+      <h3 id="player-dashboard">Player Dashboard</h3>
+      <p>Pandas + Matplotlib dashboard visualizing player metrics from CSV data.</p>
+      <p><strong>Tech:</strong> Python, pandas, matplotlib</p>
+      <a href="https://github.com/jguidi1" class="project-link">View on GitHub</a>
+    </div>
+
+    <!-- Add more projects here -->
+  </section>
+
+  <!-- Footer -->
   <footer>
     <p>© 2025 Joseph Guidi</p>
   </footer>
